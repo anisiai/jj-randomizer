@@ -5,6 +5,7 @@ export type Song = {
   artist: string; // multiple artists joined with ", "
   durationSec: number;
   spotifyUrl: string; // https://open.spotify.com/track/...
+  sample?: boolean; // placeholder shipped with the repo: Spotify can't play it
 };
 
 /** The five BZDC Jack & Jill judging criteria. */

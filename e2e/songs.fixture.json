@@ -1,0 +1,37 @@
+[
+  {
+    "id": "0TestTrack01AbCdEfGhIj",
+    "title": "Test track 1",
+    "artist": "Test artist",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/"
+  },
+  {
+    "id": "0TestTrack02AbCdEfGhIj",
+    "title": "Test track 2",
+    "artist": "Test artist",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/"
+  },
+  {
+    "id": "0TestTrack03AbCdEfGhIj",
+    "title": "Test track 3",
+    "artist": "Test artist",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/"
+  },
+  {
+    "id": "0TestTrack04AbCdEfGhIj",
+    "title": "Test track 4",
+    "artist": "Test artist",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/"
+  },
+  {
+    "id": "0TestTrack05AbCdEfGhIj",
+    "title": "Test track 5",
+    "artist": "Test artist",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/"
+  }
+]

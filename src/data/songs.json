@@ -1,12 +1,82 @@
 [
-  { "id": "sample01", "title": "Sample track 1", "artist": "Sample artist", "durationSec": 214, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample02", "title": "Sample track 2", "artist": "Sample artist", "durationSec": 198, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample03", "title": "Sample track 3", "artist": "Sample artist", "durationSec": 241, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample04", "title": "Sample track 4", "artist": "Sample artist", "durationSec": 187, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample05", "title": "Sample track 5", "artist": "Sample artist", "durationSec": 225, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample06", "title": "Sample track 6", "artist": "Sample artist", "durationSec": 203, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample07", "title": "Sample track 7", "artist": "Sample artist", "durationSec": 236, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample08", "title": "Sample track 8", "artist": "Sample artist", "durationSec": 192, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample09", "title": "Sample track 9", "artist": "Sample artist", "durationSec": 219, "spotifyUrl": "https://open.spotify.com/" },
-  { "id": "sample10", "title": "Sample track 10", "artist": "Sample artist", "durationSec": 207, "spotifyUrl": "https://open.spotify.com/" }
+  {
+    "id": "sample01",
+    "title": "Sample track 1",
+    "artist": "Sample artist",
+    "durationSec": 214,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample02",
+    "title": "Sample track 2",
+    "artist": "Sample artist",
+    "durationSec": 198,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample03",
+    "title": "Sample track 3",
+    "artist": "Sample artist",
+    "durationSec": 241,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample04",
+    "title": "Sample track 4",
+    "artist": "Sample artist",
+    "durationSec": 187,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample05",
+    "title": "Sample track 5",
+    "artist": "Sample artist",
+    "durationSec": 225,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample06",
+    "title": "Sample track 6",
+    "artist": "Sample artist",
+    "durationSec": 203,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample07",
+    "title": "Sample track 7",
+    "artist": "Sample artist",
+    "durationSec": 236,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample08",
+    "title": "Sample track 8",
+    "artist": "Sample artist",
+    "durationSec": 192,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample09",
+    "title": "Sample track 9",
+    "artist": "Sample artist",
+    "durationSec": 219,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  },
+  {
+    "id": "sample10",
+    "title": "Sample track 10",
+    "artist": "Sample artist",
+    "durationSec": 207,
+    "spotifyUrl": "https://open.spotify.com/",
+    "sample": true
+  }
 ]

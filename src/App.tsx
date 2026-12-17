@@ -171,6 +171,10 @@ export function App() {
       beginCountdown(false);
       return;
     }
+    if (current.song.sample) {
+      setPlayError("This is a sample song, so Spotify can't play it. Sync your playlist (npm run spotify:sync) to play real songs.");
+      return;
+    }
     setStarting(true);
     setPlayError(null);
     try {
