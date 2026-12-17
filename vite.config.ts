@@ -6,6 +6,8 @@ import preact from '@preact/preset-vite';
 export default defineConfig({
   base: './',
   plugins: [preact()],
+  // Spotify only accepts 127.0.0.1 (not "localhost") as a local redirect address.
+  server: { host: '127.0.0.1', port: 5173, strictPort: true },
   test: {
     include: ['src/**/*.test.ts'],
   },

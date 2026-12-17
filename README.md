@@ -34,6 +34,16 @@ Spotify refresh tokens expire 6 months after you sign in. When that happens, the
 
 `.env` is git-ignored. Never commit it or paste its values anywhere.
 
+## Play songs from the app (Spotify Premium)
+
+Tap **Connect Spotify** once per browser. After that, **Start round** plays the drawn song from the start on your Spotify app and starts the countdown in the same tap. During a round you see what's playing, with pause/resume and restart; the song pauses when the round ends.
+
+- Sign-in is PKCE in the browser (`src/lib/spotifyAuth.ts`): no Client Secret, and it asks only for `user-read-playback-state` and `user-modify-playback-state`. Tokens stay in the browser and refresh themselves; after Spotify's 6-month limit the app shows **Connect Spotify** again.
+- Playback goes through the Web API (`src/lib/spotifyPlayer.ts`), so Spotify must be open on some device. If none is active, the app picks an open one (your phone first) or tells you to open Spotify, with **Start without music** as a way out.
+- Personal-tier apps allow up to five authorized users, so visitors who aren't signed in get the plain **Open in Spotify** link.
+- Redirect URIs to register on the Spotify app: `https://anisiai.github.io/jj-randomizer/` and `http://127.0.0.1:5173/` (`npm run dev` serves on 127.0.0.1, because Spotify doesn't accept `localhost`).
+- The Spotify API is mocked in the Playwright tests (`e2e/spotify.spec.ts`), so CI never touches a real account.
+
 ## Deploy
 
 Pushing to `main` runs the tests and publishes to GitHub Pages (`.github/workflows/deploy.yml`). One-time setup: repo **Settings → Pages → Source: GitHub Actions**. Everything is free: GitHub Pages, GitHub Actions on a public repo, and open-source tools.
