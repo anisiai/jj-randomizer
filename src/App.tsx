@@ -15,6 +15,7 @@ import {
   type PlaybackState,
 } from './lib/spotifyPlayer';
 import { useSpotify } from './lib/useSpotify';
+import { activateWebPlayer, waitForWebDevice } from './lib/webPlayer';
 import type { Song } from './types';
 
 type Phase = 'ready' | 'spun' | 'running' | 'done';
@@ -83,6 +84,7 @@ export function App() {
   const [noDevice, setNoDevice] = useState(false);
   const [playback, setPlayback] = useState<PlaybackState | null>(null);
   const [musicOn, setMusicOn] = useState(false); // this round started the music in Spotify
+  const [playingWhere, setPlayingWhere] = useState<'in-app' | 'spotify-app' | null>(null);
 
   const left = phase === 'running' ? secondsLeft(startedAt, now, roundSec) : roundSec;
 
@@ -154,6 +156,7 @@ export function App() {
   }, [phase, left]);
 
   const doSpin = () => {
+    activateWebPlayer(); // a tap: lets the in-app player make sound on phones
     const next = spin(randomizer.current, CATEGORY_WEIGHTS, Math.random);
     randomizer.current = next.state;
     setCurrent(next.result);
@@ -185,11 +188,13 @@ export function App() {
       setPlayError("This is a sample song, so Spotify can't play it. Sync your playlist (npm run spotify:sync) to play real songs.");
       return;
     }
+    activateWebPlayer(); // must happen inside the tap, before any await
     setStarting(true);
     setPlayError(null);
     setNoDevice(false);
     try {
-      await playTrack(current.song.id);
+      const webDevice = spotify.needsReconnect ? null : await waitForWebDevice();
+      setPlayingWhere(await playTrack(current.song.id, undefined, webDevice));
       beginCountdown(true);
     } catch (error) {
       handleSpotifyError(error);
@@ -249,7 +254,14 @@ export function App() {
         </header>
         {notice}
         <div class="spotify-bar">
-          {spotify.connected ? (
+          {spotify.connected && spotify.needsReconnect ? (
+            <>
+              <span class="spotify-status spotify-status--muted">Reconnect once to play music right here</span>
+              <button class="btn btn--small" onClick={spotify.connect}>
+                Reconnect
+              </button>
+            </>
+          ) : spotify.connected ? (
             <>
               <span class="spotify-status">
                 <span class="dot" aria-hidden="true" />
@@ -365,7 +377,11 @@ export function App() {
         <section class="now-playing" aria-label="Now playing">
           <div class="song-text">
             <div class="now-label">
-              {playback?.deviceName ? `Playing on ${playback.deviceName}` : 'Spotify'}
+              {playingWhere === 'in-app'
+                ? 'Playing in this app'
+                : playback?.deviceName
+                  ? `Playing on ${playback.deviceName}`
+                  : 'Spotify'}
               {otherSong ? ' · a different song' : ''}
             </div>
             <div class="song-title song-title--small">{playback?.title ?? song.title}</div>

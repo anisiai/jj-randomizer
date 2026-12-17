@@ -50,7 +50,9 @@ describe('PKCE', () => {
       buildAuthorizeUrl({ clientId: 'c', redirectUri: 'https://x.test/app/', challenge: 'ch', state: 'st' }),
     );
     expect(url.origin + url.pathname).toBe('https://accounts.spotify.com/authorize');
-    expect(url.searchParams.get('scope')).toBe('user-read-playback-state user-modify-playback-state');
+    expect(url.searchParams.get('scope')).toBe(
+      'user-read-playback-state user-modify-playback-state streaming user-read-email user-read-private',
+    );
     expect(url.searchParams.get('code_challenge_method')).toBe('S256');
     expect(url.searchParams.get('redirect_uri')).toBe('https://x.test/app/');
   });
@@ -132,5 +134,25 @@ describe('getAccessToken', () => {
     const [a, b] = await Promise.all([getAccessToken(d), getAccessToken(d)]);
     expect([a, b]).toEqual(['new', 'new']);
     expect(fetch).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('canPlayInBrowser', () => {
+  it('needs the streaming scope, so older sign-ins are asked to reconnect', async () => {
+    const { canPlayInBrowser } = await import('./spotifyAuth');
+    const store = (scope?: string) =>
+      memoryStore({ [TOKEN_KEY]: JSON.stringify({ accessToken: 'a', refreshToken: 'r', expiresAt: 1, scope }) });
+    expect(canPlayInBrowser(store())).toBe(false);
+    expect(canPlayInBrowser(store('user-read-playback-state user-modify-playback-state'))).toBe(false);
+    expect(canPlayInBrowser(store('streaming user-read-email user-read-private'))).toBe(true);
+  });
+
+  it('keeps the granted scope across refreshes', async () => {
+    const storage = memoryStore({
+      [TOKEN_KEY]: JSON.stringify({ accessToken: 'old', refreshToken: 'r1', expiresAt: 0, scope: 'streaming' }),
+    });
+    const fetch = vi.fn().mockResolvedValue(jsonResponse({ access_token: 'new', expires_in: 3600 }));
+    await getAccessToken(deps({ fetch, storage }));
+    expect(loadTokens(storage)?.scope).toBe('streaming');
   });
 });

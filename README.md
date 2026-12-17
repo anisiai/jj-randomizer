@@ -38,8 +38,11 @@ Spotify refresh tokens expire 6 months after you sign in. When that happens, the
 
 Tap **Connect Spotify** once per browser. After that, **Start round** plays the drawn song from the start on your Spotify app and starts the countdown in the same tap. During a round you see what's playing, with pause/resume and restart; the song pauses when the round ends.
 
-- Sign-in is PKCE in the browser (`src/lib/spotifyAuth.ts`): no Client Secret, and it asks only for `user-read-playback-state` and `user-modify-playback-state`. Tokens stay in the browser and refresh themselves; after Spotify's 6-month limit the app shows **Connect Spotify** again.
-- Playback goes through the Web API (`src/lib/spotifyPlayer.ts`), so Spotify must be open on some device. If none is active, the app picks an open one (your phone first) or tells you to open Spotify, with **Start without music** as a way out.
+- Sign-in is PKCE in the browser (`src/lib/spotifyAuth.ts`): no Client Secret, and it asks only for playback scopes: `user-read-playback-state`, `user-modify-playback-state`, and `streaming` (with `user-read-email` and `user-read-private`, which the in-app player requires). Tokens stay in the browser and refresh themselves; after Spotify's 6-month limit the app shows **Connect Spotify** again.
+- The page itself is a Spotify player (Spotify's Web Playback SDK, `src/lib/webPlayer.ts`), so music plays right in the browser and the Spotify app doesn't need to be open. The SDK is unlocked on the tap that starts the round, because phones only allow audio that a tap started.
+- If the in-app player can't start, playback falls back to the Web API (`src/lib/spotifyPlayer.ts`) and plays on your Spotify app. If that isn't awake either, the app offers **Open Spotify** and **Start without music**.
+- Sign-ins from before in-app playback get a one-time **Reconnect** prompt (the in-app player needs the `streaming` scope).
+- On iPhone: Share → **Add to Home Screen** opens it full-screen with its own icon.
 - Personal-tier apps allow up to five authorized users, so visitors who aren't signed in get the plain **Open in Spotify** link.
 - Redirect URIs to register on the Spotify app: `https://anisiai.github.io/jj-randomizer/` and `http://127.0.0.1:5173/` (`npm run dev` serves on 127.0.0.1, because Spotify doesn't accept `localhost`).
 - The Spotify API is mocked in the Playwright tests (`e2e/spotify.spec.ts`), so CI never touches a real account.

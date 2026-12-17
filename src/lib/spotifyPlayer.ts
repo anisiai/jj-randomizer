@@ -62,13 +62,30 @@ function throwFor(error: { status: number; reason?: string; message?: string }):
 }
 
 /**
- * Plays one track from the start. If no device is active but Spotify is open somewhere,
- * it picks that device (the phone first) instead of failing.
+ * Plays one track from the start.
+ * 1. On `preferredDeviceId` (this page's own in-app player) when given.
+ * 2. Otherwise, or if that fails, on whatever Spotify device is active.
+ * 3. If none is active but Spotify is open somewhere, on that device (the phone first).
+ * Returns where it ended up playing.
  */
-export async function playTrack(trackId: string, deps: AuthDeps = defaultDeps()): Promise<void> {
+export async function playTrack(
+  trackId: string,
+  deps: AuthDeps = defaultDeps(),
+  preferredDeviceId?: string | null,
+): Promise<'in-app' | 'spotify-app'> {
   const body = JSON.stringify({ uris: [`spotify:track:${trackId}`], position_ms: 0 });
+
+  if (preferredDeviceId) {
+    const inApp = await call(deps, `/me/player/play?device_id=${encodeURIComponent(preferredDeviceId)}`, {
+      method: 'PUT',
+      body,
+    });
+    if (inApp.ok) return 'in-app';
+    // fall through to the Spotify app
+  }
+
   let response = await call(deps, '/me/player/play', { method: 'PUT', body });
-  if (response.ok) return;
+  if (response.ok) return 'spotify-app';
 
   const error = await readError(response);
   if (error.status !== 404 && error.reason !== 'NO_ACTIVE_DEVICE') throwFor(error);
@@ -83,6 +100,7 @@ export async function playTrack(trackId: string, deps: AuthDeps = defaultDeps())
 
   response = await call(deps, `/me/player/play?device_id=${encodeURIComponent(device.id!)}`, { method: 'PUT', body });
   if (!response.ok) throwFor(await readError(response));
+  return 'spotify-app';
 }
 
 export async function pause(deps: AuthDeps = defaultDeps()): Promise<void> {

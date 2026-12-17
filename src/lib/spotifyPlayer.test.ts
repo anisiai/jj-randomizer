@@ -96,3 +96,21 @@ describe('getPlaybackState', () => {
     expect(await getPlaybackState(deps(vi.fn().mockResolvedValue(res(204))))).toBeNull();
   });
 });
+
+describe('playTrack with the in-app player', () => {
+  it('plays on the in-app device when it is ready', async () => {
+    const fetch = vi.fn().mockResolvedValue(res(204));
+    expect(await playTrack('abc', deps(fetch), 'web-device')).toBe('in-app');
+    expect(fetch.mock.calls[0][0]).toBe('https://api.spotify.com/v1/me/player/play?device_id=web-device');
+    expect(fetch).toHaveBeenCalledTimes(1);
+  });
+
+  it('falls back to the Spotify app when the in-app device fails', async () => {
+    const fetch = vi
+      .fn()
+      .mockResolvedValueOnce(res(404, { error: { status: 404, message: 'Device not found' } }))
+      .mockResolvedValueOnce(res(204));
+    expect(await playTrack('abc', deps(fetch), 'web-device')).toBe('spotify-app');
+    expect(fetch.mock.calls[1][0]).toBe('https://api.spotify.com/v1/me/player/play');
+  });
+});

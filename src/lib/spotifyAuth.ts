@@ -8,8 +8,13 @@
 export const SPOTIFY_CLIENT_ID: string =
   import.meta.env.VITE_SPOTIFY_CLIENT_ID ?? '3bf719747814460a9f1c3bc305d6dfce';
 
-/** Only playback: see what's playing and control it. No library or playlist access. */
-export const PLAYER_SCOPES = 'user-read-playback-state user-modify-playback-state';
+/**
+ * Only playback: see what's playing, control it, and play inside this page (`streaming`,
+ * which Spotify's in-browser player also needs `user-read-email` and `user-read-private` for).
+ * No library or playlist access.
+ */
+export const PLAYER_SCOPES =
+  'user-read-playback-state user-modify-playback-state streaming user-read-email user-read-private';
 
 const TOKEN_KEY = 'jj-randomizer.spotify';
 const PENDING_KEY = 'jj-randomizer.spotify-pending';
@@ -19,6 +24,7 @@ export type StoredTokens = {
   accessToken: string;
   refreshToken: string;
   expiresAt: number; // ms since epoch
+  scope?: string; // what Spotify actually granted (missing on sign-ins from before in-app playback)
 };
 
 /** Minimal storage interface, so tests can pass an in-memory one. */
@@ -189,14 +195,16 @@ export function loadTokens(storage: KeyValueStore): StoredTokens | null {
 
 function saveTokens(
   deps: AuthDeps,
-  data: { access_token: string; refresh_token?: string; expires_in?: number },
+  data: { access_token: string; refresh_token?: string; expires_in?: number; scope?: string },
   previousRefresh: string | null,
+  previousScope?: string,
 ): StoredTokens {
   const tokens: StoredTokens = {
     accessToken: data.access_token,
     // PKCE refresh responses usually rotate the refresh token: always keep the newest.
     refreshToken: data.refresh_token ?? previousRefresh ?? '',
     expiresAt: deps.now() + (data.expires_in ?? 3600) * 1000,
+    scope: data.scope ?? previousScope,
   };
   deps.storage.setItem(TOKEN_KEY, JSON.stringify(tokens));
   return tokens;
@@ -204,6 +212,11 @@ function saveTokens(
 
 export function signOut(storage: KeyValueStore = defaultDeps().storage): void {
   storage.removeItem(TOKEN_KEY);
+}
+
+/** True when the sign-in allows playing inside this page (needs `streaming`). */
+export function canPlayInBrowser(storage: KeyValueStore = defaultDeps().storage): boolean {
+  return (loadTokens(storage)?.scope ?? '').split(' ').includes('streaming');
 }
 
 export function isSignedIn(storage: KeyValueStore = defaultDeps().storage): boolean {
@@ -243,7 +256,7 @@ export async function getAccessToken(
         return null;
       }
       if (!response.ok || !data.access_token) return null; // temporary problem: keep the sign-in
-      return saveTokens(deps, data, tokens.refreshToken).accessToken;
+      return saveTokens(deps, data, tokens.refreshToken, tokens.scope).accessToken;
     } catch {
       return null; // offline: keep the sign-in, try again later
     } finally {
