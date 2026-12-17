@@ -6,6 +6,7 @@ import { formatClock, secondsLeft } from './lib/timer';
 import { createWakeLock } from './lib/wakeLock';
 import {
   getPlaybackState,
+  NoDeviceError,
   NotSignedInError,
   pause,
   playTrack,
@@ -79,6 +80,7 @@ export function App() {
   const [now, setNow] = useState(() => Date.now());
   const [starting, setStarting] = useState(false);
   const [playError, setPlayError] = useState<string | null>(null);
+  const [noDevice, setNoDevice] = useState(false);
   const [playback, setPlayback] = useState<PlaybackState | null>(null);
   const [musicOn, setMusicOn] = useState(false); // this round started the music in Spotify
 
@@ -87,6 +89,13 @@ export function App() {
   const handleSpotifyError = (error: unknown) => {
     if (error instanceof NotSignedInError) {
       spotify.markSignedOut('Your Spotify sign-in has expired. Connect Spotify again.');
+      return;
+    }
+    if (error instanceof NoDeviceError) {
+      setNoDevice(true);
+      setPlayError(
+        "Spotify isn't awake on this device. Tap Open Spotify, play any song for a second, then come back and tap Start round.",
+      );
       return;
     }
     setPlayError(error instanceof Error ? error.message : 'Spotify could not start the song.');
@@ -149,6 +158,7 @@ export function App() {
     randomizer.current = next.state;
     setCurrent(next.result);
     setPlayError(null);
+    setNoDevice(false);
     setPlayback(null);
     setMusicOn(false);
     setPhase('spun');
@@ -177,6 +187,7 @@ export function App() {
     }
     setStarting(true);
     setPlayError(null);
+    setNoDevice(false);
     try {
       await playTrack(current.song.id);
       beginCountdown(true);
@@ -296,11 +307,18 @@ export function App() {
           <p class="challenge-hint">{CATEGORY_HINTS[challenge.category]}</p>
         </section>
         {playError && (
-          <div class="notice notice--error" role="alert">
+          <div class="notice notice--error notice--stack" role="alert">
             <span>{playError}</span>
-            <button class="link-btn" onClick={() => beginCountdown(false)}>
-              Start without music
-            </button>
+            <div class="notice-actions">
+              {noDevice && (
+                <a class="btn btn--small" href={song.spotifyUrl} target="_blank" rel="noopener noreferrer">
+                  Open Spotify
+                </a>
+              )}
+              <button class="link-btn" onClick={() => beginCountdown(false)}>
+                Start without music
+              </button>
+            </div>
           </div>
         )}
         <div class="button-row">

@@ -74,7 +74,8 @@ test('connected but Spotify is not open: explains, and can start without music',
 
   await page.getByRole('button', { name: 'Spin' }).click();
   await page.getByRole('button', { name: 'Start round' }).click();
-  await expect(page.getByRole('alert')).toContainText('Open Spotify on your phone');
+  await expect(page.getByRole('alert')).toContainText("Spotify isn't awake");
+  await expect(page.getByRole('link', { name: 'Open Spotify' })).toHaveAttribute('href', /open\.spotify\.com/);
 
   await page.getByRole('button', { name: 'Start without music' }).click();
   await expect(page.getByTestId('clock')).toBeVisible();
