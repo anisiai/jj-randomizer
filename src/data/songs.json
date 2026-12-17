@@ -1,82 +1,1360 @@
 [
   {
-    "id": "sample01",
-    "title": "Sample track 1",
-    "artist": "Sample artist",
-    "durationSec": 214,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "4JOP8ELK6AaeySe7sKe996",
+    "title": "Un-thinkable (I'm Ready)",
+    "artist": "Alicia Keys",
+    "durationSec": 249,
+    "spotifyUrl": "https://open.spotify.com/track/4JOP8ELK6AaeySe7sKe996"
   },
   {
-    "id": "sample02",
-    "title": "Sample track 2",
-    "artist": "Sample artist",
-    "durationSec": 198,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "4fEQMjoQLMpa101YxP06G6",
+    "title": "Xtraga",
+    "artist": "Elji Beatzkilla, Real'Or'Beat",
+    "durationSec": 329,
+    "spotifyUrl": "https://open.spotify.com/track/4fEQMjoQLMpa101YxP06G6"
   },
   {
-    "id": "sample03",
-    "title": "Sample track 3",
-    "artist": "Sample artist",
-    "durationSec": 241,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "4UKJUbcuStnnxLeJmVJsSc",
+    "title": "Lean On",
+    "artist": "Major Lazer, MØ, DJ Snake",
+    "durationSec": 177,
+    "spotifyUrl": "https://open.spotify.com/track/4UKJUbcuStnnxLeJmVJsSc"
   },
   {
-    "id": "sample04",
-    "title": "Sample track 4",
-    "artist": "Sample artist",
+    "id": "4wDpCnFqyqRxBvRkwtjy6o",
+    "title": "I Mean It",
+    "artist": "Lola Jane",
+    "durationSec": 272,
+    "spotifyUrl": "https://open.spotify.com/track/4wDpCnFqyqRxBvRkwtjy6o"
+  },
+  {
+    "id": "7GoXK3wa1Bxt9gVUJvv7Cy",
+    "title": "All Mine",
+    "artist": "PLAZA",
+    "durationSec": 235,
+    "spotifyUrl": "https://open.spotify.com/track/7GoXK3wa1Bxt9gVUJvv7Cy"
+  },
+  {
+    "id": "3ibKnFDaa3GhpPGlOUj7ff",
+    "title": "Let Me Love You",
+    "artist": "Mario",
+    "durationSec": 257,
+    "spotifyUrl": "https://open.spotify.com/track/3ibKnFDaa3GhpPGlOUj7ff"
+  },
+  {
+    "id": "6AbiV7TL7xOVMV6tvRBb4c",
+    "title": "Whine N Go Down",
+    "artist": "Aleo, Manson",
+    "durationSec": 168,
+    "spotifyUrl": "https://open.spotify.com/track/6AbiV7TL7xOVMV6tvRBb4c"
+  },
+  {
+    "id": "2GBwxkBpmhs9UoDxsBeP4a",
+    "title": "Cigana",
+    "artist": "Malibu, Delacruz, Clau, Luccas Carlos, Keviin",
+    "durationSec": 266,
+    "spotifyUrl": "https://open.spotify.com/track/2GBwxkBpmhs9UoDxsBeP4a"
+  },
+  {
+    "id": "5l3CML2OnzfNs5RfVgbcLt",
+    "title": "Talk Dirty (feat. 2 Chainz)",
+    "artist": "Jason Derulo, 2 Chainz",
+    "durationSec": 178,
+    "spotifyUrl": "https://open.spotify.com/track/5l3CML2OnzfNs5RfVgbcLt"
+  },
+  {
+    "id": "3Q9DfuTJnfzk8po75FpilR",
+    "title": "Shape of My Heart",
+    "artist": "Boyce Avenue",
+    "durationSec": 275,
+    "spotifyUrl": "https://open.spotify.com/track/3Q9DfuTJnfzk8po75FpilR"
+  },
+  {
+    "id": "4ahEFaNOzYThGI4PZCjjaT",
+    "title": "Gitana",
+    "artist": "Claydee, Lil Eddie",
+    "durationSec": 184,
+    "spotifyUrl": "https://open.spotify.com/track/4ahEFaNOzYThGI4PZCjjaT"
+  },
+  {
+    "id": "2ijef6ni2amuunRoKTlgww",
+    "title": "Sin Pijama",
+    "artist": "Becky G, NATTI NATASHA",
+    "durationSec": 189,
+    "spotifyUrl": "https://open.spotify.com/track/2ijef6ni2amuunRoKTlgww"
+  },
+  {
+    "id": "4pryE6cN2gFL1FVF5fYINl",
+    "title": "Leave The Door Open",
+    "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+    "durationSec": 242,
+    "spotifyUrl": "https://open.spotify.com/track/4pryE6cN2gFL1FVF5fYINl"
+  },
+  {
+    "id": "3Ga6eKrUFf12ouh9Yw3v2D",
+    "title": "Downtown",
+    "artist": "Anitta, J Balvin",
+    "durationSec": 193,
+    "spotifyUrl": "https://open.spotify.com/track/3Ga6eKrUFf12ouh9Yw3v2D"
+  },
+  {
+    "id": "4nHSECgh13DeUEtpw0axFC",
+    "title": "Rebeca",
+    "artist": "Mc Livinho, Gerex, Maejor",
+    "durationSec": 202,
+    "spotifyUrl": "https://open.spotify.com/track/4nHSECgh13DeUEtpw0axFC"
+  },
+  {
+    "id": "7JsIEz27QU9kk7z1EEp9kt",
+    "title": "R.I.P. (feat. Rita Ora & Anitta)",
+    "artist": "Sofía Reyes, Rita Ora, Anitta",
     "durationSec": 187,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "spotifyUrl": "https://open.spotify.com/track/7JsIEz27QU9kk7z1EEp9kt"
   },
   {
-    "id": "sample05",
-    "title": "Sample track 5",
-    "artist": "Sample artist",
+    "id": "7kHEGPPEyN1E6lpFDqUb7h",
+    "title": "Mayhem 7.0",
+    "artist": "The Kemist, Dj Braindead, Nyanda",
+    "durationSec": 211,
+    "spotifyUrl": "https://open.spotify.com/track/7kHEGPPEyN1E6lpFDqUb7h"
+  },
+  {
+    "id": "16J3NxQVtGpLS5gnFI0u97",
+    "title": "Droga Pura",
+    "artist": "2Much",
+    "durationSec": 254,
+    "spotifyUrl": "https://open.spotify.com/track/16J3NxQVtGpLS5gnFI0u97"
+  },
+  {
+    "id": "1h56pYe7mZgJ36J3Z1LOmQ",
+    "title": "Dando Love",
+    "artist": "Anselmo Ralph, Gaab",
+    "durationSec": 182,
+    "spotifyUrl": "https://open.spotify.com/track/1h56pYe7mZgJ36J3Z1LOmQ"
+  },
+  {
+    "id": "34ceTg8ChN5HjrqiIYCn9Q",
+    "title": "Miss Independent",
+    "artist": "Ne-Yo",
+    "durationSec": 232,
+    "spotifyUrl": "https://open.spotify.com/track/34ceTg8ChN5HjrqiIYCn9Q"
+  },
+  {
+    "id": "1GxMCUGd7TIKXDjr2iAdyY",
+    "title": "Teu Feitiço",
+    "artist": "Mylson, Aires João",
+    "durationSec": 240,
+    "spotifyUrl": "https://open.spotify.com/track/1GxMCUGd7TIKXDjr2iAdyY"
+  },
+  {
+    "id": "76f80OuLhU16HSNTi29NvX",
+    "title": "Hora Ki Bo Pega Fogo (feat. Mika Mendes)",
+    "artist": "G-Amado",
+    "durationSec": 229,
+    "spotifyUrl": "https://open.spotify.com/track/76f80OuLhU16HSNTi29NvX"
+  },
+  {
+    "id": "2XghxCSGfhpGR2B3ahQXVr",
+    "title": "Lento",
+    "artist": "Mr Eazi, J Balvin",
+    "durationSec": 189,
+    "spotifyUrl": "https://open.spotify.com/track/2XghxCSGfhpGR2B3ahQXVr"
+  },
+  {
+    "id": "0bBd6K5X4W7t9GyXcaVOA7",
+    "title": "Sigue",
+    "artist": "J Balvin, Ed Sheeran",
+    "durationSec": 159,
+    "spotifyUrl": "https://open.spotify.com/track/0bBd6K5X4W7t9GyXcaVOA7"
+  },
+  {
+    "id": "6zEgnpM0qYmHLDnh8WPejL",
+    "title": "Amarillo",
+    "artist": "J Balvin",
+    "durationSec": 158,
+    "spotifyUrl": "https://open.spotify.com/track/6zEgnpM0qYmHLDnh8WPejL"
+  },
+  {
+    "id": "0GzuHFG4Ql6DoyxFRnIk3F",
+    "title": "Hawái - Remix",
+    "artist": "Maluma, The Weeknd",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/track/0GzuHFG4Ql6DoyxFRnIk3F"
+  },
+  {
+    "id": "2Z8yfpFX0ZMavHkcIeHiO1",
+    "title": "Monster (Shawn Mendes & Justin Bieber)",
+    "artist": "Shawn Mendes, Justin Bieber",
+    "durationSec": 179,
+    "spotifyUrl": "https://open.spotify.com/track/2Z8yfpFX0ZMavHkcIeHiO1"
+  },
+  {
+    "id": "0S44JCu02uUNP85KkAR39J",
+    "title": "Taka",
+    "artist": "Aaar, J Graterol",
+    "durationSec": 175,
+    "spotifyUrl": "https://open.spotify.com/track/0S44JCu02uUNP85KkAR39J"
+  },
+  {
+    "id": "0oKETgPvdT9s5Ikr2BHtjj",
+    "title": "Cola (feat. Papi Mikey Dinero)",
+    "artist": "Puri, Valeria Sandoval, Dj Punish, Papi Mikey Dinero",
+    "durationSec": 151,
+    "spotifyUrl": "https://open.spotify.com/track/0oKETgPvdT9s5Ikr2BHtjj"
+  },
+  {
+    "id": "0AUo6oJFrBjZ7eAwhaezcc",
+    "title": "Palo",
+    "artist": "Puri, KILATE TESLA, Kalibwoy",
+    "durationSec": 166,
+    "spotifyUrl": "https://open.spotify.com/track/0AUo6oJFrBjZ7eAwhaezcc"
+  },
+  {
+    "id": "4tncqHYNoURNnzGbuTkpm1",
+    "title": "OEH AH",
+    "artist": "Raynor Bruges, Ghetto Flow, Bamo",
+    "durationSec": 172,
+    "spotifyUrl": "https://open.spotify.com/track/4tncqHYNoURNnzGbuTkpm1"
+  },
+  {
+    "id": "7HdUnaN512R9oB2QyL8Brl",
+    "title": "A Muse",
+    "artist": "dvsn",
+    "durationSec": 222,
+    "spotifyUrl": "https://open.spotify.com/track/7HdUnaN512R9oB2QyL8Brl"
+  },
+  {
+    "id": "3hvo1W0gN2Dd3KdZbjDEIi",
+    "title": "Tequila",
+    "artist": "Dynamo",
+    "durationSec": 230,
+    "spotifyUrl": "https://open.spotify.com/track/3hvo1W0gN2Dd3KdZbjDEIi"
+  },
+  {
+    "id": "21APqojNPu9DtTYtegOhjY",
+    "title": "Sambo",
+    "artist": "Elji Beatzkilla, Sambo",
+    "durationSec": 142,
+    "spotifyUrl": "https://open.spotify.com/track/21APqojNPu9DtTYtegOhjY"
+  },
+  {
+    "id": "49edSHF9uyi2IHOwtsTxjo",
+    "title": "Muy Caliente",
+    "artist": "VERSANO, MC V.E.G.A",
+    "durationSec": 176,
+    "spotifyUrl": "https://open.spotify.com/track/49edSHF9uyi2IHOwtsTxjo"
+  },
+  {
+    "id": "6FZDfxM3a3UCqtzo5pxSLZ",
+    "title": "Without Me",
+    "artist": "Halsey",
+    "durationSec": 202,
+    "spotifyUrl": "https://open.spotify.com/track/6FZDfxM3a3UCqtzo5pxSLZ"
+  },
+  {
+    "id": "1p1iq2npedwN1k112m7UPf",
+    "title": "Talk Is Cheap",
+    "artist": "JMSN",
+    "durationSec": 259,
+    "spotifyUrl": "https://open.spotify.com/track/1p1iq2npedwN1k112m7UPf"
+  },
+  {
+    "id": "3W54juZUAjga2C5OSI2ezM",
+    "title": "No Limão",
+    "artist": "Ravidson, 2Much",
+    "durationSec": 243,
+    "spotifyUrl": "https://open.spotify.com/track/3W54juZUAjga2C5OSI2ezM"
+  },
+  {
+    "id": "6yQ044XIn8EtdrYCEbjkJO",
+    "title": "Boca Louca",
+    "artist": "Dynamo, Josslyn",
+    "durationSec": 232,
+    "spotifyUrl": "https://open.spotify.com/track/6yQ044XIn8EtdrYCEbjkJO"
+  },
+  {
+    "id": "53ETzLQQKFCzykRbqWb1ph",
+    "title": "Gimme That",
+    "artist": "Chris Brown",
+    "durationSec": 187,
+    "spotifyUrl": "https://open.spotify.com/track/53ETzLQQKFCzykRbqWb1ph"
+  },
+  {
+    "id": "07eSdZVhJG2zLEJXVONXUM",
+    "title": "Deixam em Paz",
+    "artist": "Jennifer Dias",
+    "durationSec": 253,
+    "spotifyUrl": "https://open.spotify.com/track/07eSdZVhJG2zLEJXVONXUM"
+  },
+  {
+    "id": "1Cbl3Yq8rHo7hhDQmLQagU",
+    "title": "PUSH 2 START",
+    "artist": "Tyla",
+    "durationSec": 157,
+    "spotifyUrl": "https://open.spotify.com/track/1Cbl3Yq8rHo7hhDQmLQagU"
+  },
+  {
+    "id": "3XF114ZGUQE9IXS4oZNfhQ",
+    "title": "Unica.",
+    "artist": "Marcia",
+    "durationSec": 285,
+    "spotifyUrl": "https://open.spotify.com/track/3XF114ZGUQE9IXS4oZNfhQ"
+  },
+  {
+    "id": "2Huk69nfKmAqeN4m2S7Ybj",
+    "title": "Criola",
+    "artist": "Mika Mendes",
+    "durationSec": 284,
+    "spotifyUrl": "https://open.spotify.com/track/2Huk69nfKmAqeN4m2S7Ybj"
+  },
+  {
+    "id": "0Q6Pc3dqsl6qHKZ91DPUTH",
+    "title": "Si hubieras querido",
+    "artist": "Pablo Alborán",
+    "durationSec": 221,
+    "spotifyUrl": "https://open.spotify.com/track/0Q6Pc3dqsl6qHKZ91DPUTH"
+  },
+  {
+    "id": "37eGbhE1xVFSvcKkqGb6i1",
+    "title": "Contra La Pared",
+    "artist": "Sean Paul, J Balvin",
     "durationSec": 225,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "spotifyUrl": "https://open.spotify.com/track/37eGbhE1xVFSvcKkqGb6i1"
   },
   {
-    "id": "sample06",
-    "title": "Sample track 6",
-    "artist": "Sample artist",
-    "durationSec": 203,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "5w9c2J52mkdntKOmRLeM2m",
+    "title": "Con Calma",
+    "artist": "Daddy Yankee, Snow",
+    "durationSec": 193,
+    "spotifyUrl": "https://open.spotify.com/track/5w9c2J52mkdntKOmRLeM2m"
   },
   {
-    "id": "sample07",
-    "title": "Sample track 7",
-    "artist": "Sample artist",
-    "durationSec": 236,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "0CiRnuzUmOlm2rPxRTD2nY",
+    "title": "Tell Me",
+    "artist": "USHER",
+    "durationSec": 509,
+    "spotifyUrl": "https://open.spotify.com/track/0CiRnuzUmOlm2rPxRTD2nY"
   },
   {
-    "id": "sample08",
-    "title": "Sample track 8",
-    "artist": "Sample artist",
-    "durationSec": 192,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "47cQCF21TczFSmGfpd7c07",
+    "title": "EX",
+    "artist": "Kiana Ledé",
+    "durationSec": 222,
+    "spotifyUrl": "https://open.spotify.com/track/47cQCF21TczFSmGfpd7c07"
   },
   {
-    "id": "sample09",
-    "title": "Sample track 9",
-    "artist": "Sample artist",
-    "durationSec": 219,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "id": "5NyS3oxTlos3Agl2YtZwrC",
+    "title": "RITMO (Bad Boys For Life)",
+    "artist": "Black Eyed Peas, J Balvin",
+    "durationSec": 215,
+    "spotifyUrl": "https://open.spotify.com/track/5NyS3oxTlos3Agl2YtZwrC"
   },
   {
-    "id": "sample10",
-    "title": "Sample track 10",
-    "artist": "Sample artist",
+    "id": "545N4UQoXPVZkEsvPnO0bV",
+    "title": "Human - Marian Hill Remix",
+    "artist": "Aquilo, Marian Hill",
+    "durationSec": 177,
+    "spotifyUrl": "https://open.spotify.com/track/545N4UQoXPVZkEsvPnO0bV"
+  },
+  {
+    "id": "6osaMSJh9NguagEDQcZaKx",
+    "title": "Loco Contigo (feat. J. Balvin & Tyga)",
+    "artist": "DJ Snake, J Balvin, Tyga",
+    "durationSec": 185,
+    "spotifyUrl": "https://open.spotify.com/track/6osaMSJh9NguagEDQcZaKx"
+  },
+  {
+    "id": "50NEZSNLGu473nFv5Or6gg",
+    "title": "When It Comes To Us",
+    "artist": "Frances, RITUAL",
+    "durationSec": 249,
+    "spotifyUrl": "https://open.spotify.com/track/50NEZSNLGu473nFv5Or6gg"
+  },
+  {
+    "id": "5YUyW9opqNsMSEzzecZih1",
+    "title": "X",
+    "artist": "Nicky Jam, J Balvin",
+    "durationSec": 173,
+    "spotifyUrl": "https://open.spotify.com/track/5YUyW9opqNsMSEzzecZih1"
+  },
+  {
+    "id": "0XAgk6dckPxMguoTubbuO5",
+    "title": "24 Hours",
+    "artist": "Kaylow",
+    "durationSec": 254,
+    "spotifyUrl": "https://open.spotify.com/track/0XAgk6dckPxMguoTubbuO5"
+  },
+  {
+    "id": "2BzO4w8UgbAamGlqb0gwZI",
+    "title": "Elefante",
+    "artist": "NK",
+    "durationSec": 162,
+    "spotifyUrl": "https://open.spotify.com/track/2BzO4w8UgbAamGlqb0gwZI"
+  },
+  {
+    "id": "2V5vmvIwxqVizuaYJgrmlE",
+    "title": "Josephine",
+    "artist": "RITUAL, Lisa Hannigan",
+    "durationSec": 246,
+    "spotifyUrl": "https://open.spotify.com/track/2V5vmvIwxqVizuaYJgrmlE"
+  },
+  {
+    "id": "4w8niZpiMy6qz1mntFA5uM",
+    "title": "Taki Taki (with Selena Gomez, Ozuna & Cardi B)",
+    "artist": "DJ Snake, Selena Gomez, Ozuna, Cardi B",
+    "durationSec": 213,
+    "spotifyUrl": "https://open.spotify.com/track/4w8niZpiMy6qz1mntFA5uM"
+  },
+  {
+    "id": "7sbZaYiVxwSoWSJOStOR0C",
+    "title": "Um Dois",
+    "artist": "Anselmo Ralph",
+    "durationSec": 216,
+    "spotifyUrl": "https://open.spotify.com/track/7sbZaYiVxwSoWSJOStOR0C"
+  },
+  {
+    "id": "3aw9iWUQ3VrPQltgwvN9Xu",
+    "title": "Family Affair",
+    "artist": "Mary J. Blige",
+    "durationSec": 266,
+    "spotifyUrl": "https://open.spotify.com/track/3aw9iWUQ3VrPQltgwvN9Xu"
+  },
+  {
+    "id": "2iXBZ32Fz5VDCLeE0JIdX5",
+    "title": "Better in Time",
+    "artist": "Leona Lewis",
+    "durationSec": 234,
+    "spotifyUrl": "https://open.spotify.com/track/2iXBZ32Fz5VDCLeE0JIdX5"
+  },
+  {
+    "id": "1l8vEsJOlMgYJk9xIdE8mV",
+    "title": "Back At One",
+    "artist": "Will Gittens",
+    "durationSec": 190,
+    "spotifyUrl": "https://open.spotify.com/track/1l8vEsJOlMgYJk9xIdE8mV"
+  },
+  {
+    "id": "7a3jJwrDzg8Q6fwHB6CeIy",
+    "title": "Why Now",
+    "artist": "Jean-Michel Rotin",
+    "durationSec": 298,
+    "spotifyUrl": "https://open.spotify.com/track/7a3jJwrDzg8Q6fwHB6CeIy"
+  },
+  {
+    "id": "7jIvuTTEpVMX0DSMeLodWp",
+    "title": "Jajão",
+    "artist": "Master Jake",
+    "durationSec": 248,
+    "spotifyUrl": "https://open.spotify.com/track/7jIvuTTEpVMX0DSMeLodWp"
+  },
+  {
+    "id": "35pucCKt28NvIK88gpEEjl",
+    "title": "Faz Gostoso",
+    "artist": "Blaya",
+    "durationSec": 187,
+    "spotifyUrl": "https://open.spotify.com/track/35pucCKt28NvIK88gpEEjl"
+  },
+  {
+    "id": "2qQsQUw8WYynynB274Iyie",
+    "title": "Side 2 Side",
+    "artist": "Saaphy",
+    "durationSec": 201,
+    "spotifyUrl": "https://open.spotify.com/track/2qQsQUw8WYynynB274Iyie"
+  },
+  {
+    "id": "76a47vlZKvdJeotrpMYuvQ",
+    "title": "Angela",
+    "artist": "Saian Supa Crew",
+    "durationSec": 227,
+    "spotifyUrl": "https://open.spotify.com/track/76a47vlZKvdJeotrpMYuvQ"
+  },
+  {
+    "id": "3goSVuTt3fDYDP6kRnFwuL",
+    "title": "Take A Bow",
+    "artist": "Rihanna",
+    "durationSec": 229,
+    "spotifyUrl": "https://open.spotify.com/track/3goSVuTt3fDYDP6kRnFwuL"
+  },
+  {
+    "id": "2Sla5cgNpVoRcckYjaAMKP",
+    "title": "Dream Girl",
+    "artist": "Ir Sais",
+    "durationSec": 163,
+    "spotifyUrl": "https://open.spotify.com/track/2Sla5cgNpVoRcckYjaAMKP"
+  },
+  {
+    "id": "5iAmmra4TKlT2zXT11pf7h",
+    "title": "Lentement",
+    "artist": "Robin",
+    "durationSec": 159,
+    "spotifyUrl": "https://open.spotify.com/track/5iAmmra4TKlT2zXT11pf7h"
+  },
+  {
+    "id": "15YEYgT0kDso9gwOcJFAmV",
+    "title": "O Bebê",
+    "artist": "MC Kevinho, MC Kekel",
+    "durationSec": 178,
+    "spotifyUrl": "https://open.spotify.com/track/15YEYgT0kDso9gwOcJFAmV"
+  },
+  {
+    "id": "1GN6FB6MuUlB0Q1TuIAwiS",
+    "title": "FOGO NO BARRACO",
+    "artist": "Gloria Groove, MC Tchelinho",
+    "durationSec": 145,
+    "spotifyUrl": "https://open.spotify.com/track/1GN6FB6MuUlB0Q1TuIAwiS"
+  },
+  {
+    "id": "5pLpkaIRobcvPnUmclNv6o",
+    "title": "Technicolour Beat",
+    "artist": "Oh Wonder",
+    "durationSec": 180,
+    "spotifyUrl": "https://open.spotify.com/track/5pLpkaIRobcvPnUmclNv6o"
+  },
+  {
+    "id": "5qwXl0j3T3ZjSoax00oiMe",
+    "title": "Loco",
+    "artist": "Jennifer Dias, Elji Beatzkilla",
     "durationSec": 207,
-    "spotifyUrl": "https://open.spotify.com/",
-    "sample": true
+    "spotifyUrl": "https://open.spotify.com/track/5qwXl0j3T3ZjSoax00oiMe"
+  },
+  {
+    "id": "2E80blN22E0JYEvx74V5Rr",
+    "title": "Não Pode Parar",
+    "artist": "MC Doni, MC JottaPê, Fanieh, MC Luzi",
+    "durationSec": 123,
+    "spotifyUrl": "https://open.spotify.com/track/2E80blN22E0JYEvx74V5Rr"
+  },
+  {
+    "id": "0TdZoRAZ2q35co33w9V0c0",
+    "title": "Oi Sumido",
+    "artist": "Dream Team do Passinho",
+    "durationSec": 180,
+    "spotifyUrl": "https://open.spotify.com/track/0TdZoRAZ2q35co33w9V0c0"
+  },
+  {
+    "id": "00kWGi3KI7xqeVpC6Kkaqt",
+    "title": "Vai Embora",
+    "artist": "Djodje",
+    "durationSec": 246,
+    "spotifyUrl": "https://open.spotify.com/track/00kWGi3KI7xqeVpC6Kkaqt"
+  },
+  {
+    "id": "5FDCYIol7uIVuF2BuBIxw9",
+    "title": "Do You Love Me?",
+    "artist": "N.E.D, DJ William",
+    "durationSec": 149,
+    "spotifyUrl": "https://open.spotify.com/track/5FDCYIol7uIVuF2BuBIxw9"
+  },
+  {
+    "id": "43e6yk6rHC5jQ5jha0B8hx",
+    "title": "Atrevido",
+    "artist": "Djodje",
+    "durationSec": 206,
+    "spotifyUrl": "https://open.spotify.com/track/43e6yk6rHC5jQ5jha0B8hx"
+  },
+  {
+    "id": "0DzWxYCE8YPnJt2UsVzx34",
+    "title": "Velvet Sky",
+    "artist": "Palma Players",
+    "durationSec": 300,
+    "spotifyUrl": "https://open.spotify.com/track/0DzWxYCE8YPnJt2UsVzx34"
+  },
+  {
+    "id": "0ARK753YaiJbpLUk7z5yIM",
+    "title": "Dilemma",
+    "artist": "Nelly, Kelly Rowland",
+    "durationSec": 289,
+    "spotifyUrl": "https://open.spotify.com/track/0ARK753YaiJbpLUk7z5yIM"
+  },
+  {
+    "id": "43PXER25C9JkExLBd5dObG",
+    "title": "Mi Niña - Remix",
+    "artist": "Wisin, Myke Towers, Maluma, Anitta, Los Legendarios",
+    "durationSec": 256,
+    "spotifyUrl": "https://open.spotify.com/track/43PXER25C9JkExLBd5dObG"
+  },
+  {
+    "id": "4u6BLi7MiRNpy3umClTn0D",
+    "title": "Sou Sortudo",
+    "artist": "Anselmo, Zona 5",
+    "durationSec": 248,
+    "spotifyUrl": "https://open.spotify.com/track/4u6BLi7MiRNpy3umClTn0D"
+  },
+  {
+    "id": "59ZTxQo8rBycIXPLUIKvE2",
+    "title": "Dirrty (feat. Redman)",
+    "artist": "Christina Aguilera, Redman",
+    "durationSec": 299,
+    "spotifyUrl": "https://open.spotify.com/track/59ZTxQo8rBycIXPLUIKvE2"
+  },
+  {
+    "id": "6k5ba85yPSkJz7Vh57YMML",
+    "title": "Poderosa",
+    "artist": "Djodje, Dynamo",
+    "durationSec": 249,
+    "spotifyUrl": "https://open.spotify.com/track/6k5ba85yPSkJz7Vh57YMML"
+  },
+  {
+    "id": "5tyfibJdp6LSY7yw0PneA0",
+    "title": "Banheira de Espuma",
+    "artist": "MC Neguinho do Kaxeta",
+    "durationSec": 186,
+    "spotifyUrl": "https://open.spotify.com/track/5tyfibJdp6LSY7yw0PneA0"
+  },
+  {
+    "id": "1m2xMsxbtxv21Brome189p",
+    "title": "I Wanna Know",
+    "artist": "Joe",
+    "durationSec": 297,
+    "spotifyUrl": "https://open.spotify.com/track/1m2xMsxbtxv21Brome189p"
+  },
+  {
+    "id": "2p88qjsUqXPZnuPh5lmBEV",
+    "title": "Without Me (feat. Kelly Rowland & Missy Elliott)",
+    "artist": "Fantasia, Kelly Rowland, Missy Elliott",
+    "durationSec": 271,
+    "spotifyUrl": "https://open.spotify.com/track/2p88qjsUqXPZnuPh5lmBEV"
+  },
+  {
+    "id": "6LH1KKXEw1K8UEKMK75qyz",
+    "title": "6:45",
+    "artist": "Naïka",
+    "durationSec": 202,
+    "spotifyUrl": "https://open.spotify.com/track/6LH1KKXEw1K8UEKMK75qyz"
+  },
+  {
+    "id": "6lSwB0f2MN7uhJT7q4dRvS",
+    "title": "Tasty",
+    "artist": "DaniLeigh",
+    "durationSec": 151,
+    "spotifyUrl": "https://open.spotify.com/track/6lSwB0f2MN7uhJT7q4dRvS"
+  },
+  {
+    "id": "4jOzGvdfEzVNvV1T2khqce",
+    "title": "Over Some Wine (feat. Maeta)",
+    "artist": "Rini, Maeta",
+    "durationSec": 202,
+    "spotifyUrl": "https://open.spotify.com/track/4jOzGvdfEzVNvV1T2khqce"
+  },
+  {
+    "id": "28geZj0JyBj26udjoggjqy",
+    "title": "Vampiro",
+    "artist": "2Much, Loony Johnson",
+    "durationSec": 280,
+    "spotifyUrl": "https://open.spotify.com/track/28geZj0JyBj26udjoggjqy"
+  },
+  {
+    "id": "0EDzxUaUO4j9knZsytC3V8",
+    "title": "Brown",
+    "artist": "Kyle Dion",
+    "durationSec": 235,
+    "spotifyUrl": "https://open.spotify.com/track/0EDzxUaUO4j9knZsytC3V8"
+  },
+  {
+    "id": "2YHR2QhK6nWta7rbY1on6i",
+    "title": "Tu y yo",
+    "artist": "Anitta, Chris Marshall",
+    "durationSec": 207,
+    "spotifyUrl": "https://open.spotify.com/track/2YHR2QhK6nWta7rbY1on6i"
+  },
+  {
+    "id": "4IxaQODWo3hKoi7TCdcKPn",
+    "title": "Diabla",
+    "artist": "Izzy",
+    "durationSec": 145,
+    "spotifyUrl": "https://open.spotify.com/track/4IxaQODWo3hKoi7TCdcKPn"
+  },
+  {
+    "id": "3i0jycYIDciYuA4m2j7sID",
+    "title": "Dancing In The Rain",
+    "artist": "Archie & Sizzle, DJ Kakah, Ceejay Jackson, ItsArchie",
+    "durationSec": 284,
+    "spotifyUrl": "https://open.spotify.com/track/3i0jycYIDciYuA4m2j7sID"
+  },
+  {
+    "id": "4x6xmq7quM8ebLjOAY6OQy",
+    "title": "You Make Me Wanna",
+    "artist": "Castaway Tom, Electric Pineapple, Nate James",
+    "durationSec": 157,
+    "spotifyUrl": "https://open.spotify.com/track/4x6xmq7quM8ebLjOAY6OQy"
+  },
+  {
+    "id": "1ktNayJwoiwQoWq7ffKMJf",
+    "title": "That's Me",
+    "artist": "mishlawi, Ivandro",
+    "durationSec": 203,
+    "spotifyUrl": "https://open.spotify.com/track/1ktNayJwoiwQoWq7ffKMJf"
+  },
+  {
+    "id": "1KvoW6HPuW7Mu9i55XaibE",
+    "title": "Leave (Get Out)",
+    "artist": "JoJo",
+    "durationSec": 243,
+    "spotifyUrl": "https://open.spotify.com/track/1KvoW6HPuW7Mu9i55XaibE"
+  },
+  {
+    "id": "1Yx1TbWg1zbl6gQ3SCOFCN",
+    "title": "DYING 4 YOUR LOVE",
+    "artist": "Snoh Aalegra",
+    "durationSec": 204,
+    "spotifyUrl": "https://open.spotify.com/track/1Yx1TbWg1zbl6gQ3SCOFCN"
+  },
+  {
+    "id": "01YDFjFZUt0En3YicpGlqV",
+    "title": "Ghettozouk",
+    "artist": "Johnny Ramos",
+    "durationSec": 181,
+    "spotifyUrl": "https://open.spotify.com/track/01YDFjFZUt0En3YicpGlqV"
+  },
+  {
+    "id": "0SfkMi1Ev2id6re9NqqOgp",
+    "title": "Encaixa",
+    "artist": "Dynamo",
+    "durationSec": 234,
+    "spotifyUrl": "https://open.spotify.com/track/0SfkMi1Ev2id6re9NqqOgp"
+  },
+  {
+    "id": "3Eij8meoa3YTbiGDqyXSBk",
+    "title": "Secrets",
+    "artist": "Amaria",
+    "durationSec": 206,
+    "spotifyUrl": "https://open.spotify.com/track/3Eij8meoa3YTbiGDqyXSBk"
+  },
+  {
+    "id": "2Y9HjMnUJGd6DN7IjRa2GA",
+    "title": "Sol Particular",
+    "artist": "Gabriel Elias",
+    "durationSec": 218,
+    "spotifyUrl": "https://open.spotify.com/track/2Y9HjMnUJGd6DN7IjRa2GA"
+  },
+  {
+    "id": "2KBpUQ22bRspCgoUHlGK4F",
+    "title": "Careless Whisper",
+    "artist": "Tamia",
+    "durationSec": 312,
+    "spotifyUrl": "https://open.spotify.com/track/2KBpUQ22bRspCgoUHlGK4F"
+  },
+  {
+    "id": "6C7e0Tzgd1zrjmLvbxMBXT",
+    "title": "Siempre me quedará",
+    "artist": "Bebe",
+    "durationSec": 229,
+    "spotifyUrl": "https://open.spotify.com/track/6C7e0Tzgd1zrjmLvbxMBXT"
+  },
+  {
+    "id": "0bboQ5YSJfxqvGpYFDpRQr",
+    "title": "Vais Me Perder",
+    "artist": "Anselmo Ralph",
+    "durationSec": 221,
+    "spotifyUrl": "https://open.spotify.com/track/0bboQ5YSJfxqvGpYFDpRQr"
+  },
+  {
+    "id": "1BoDeH9mShHMX9NWzKSz4a",
+    "title": "Te Liguei",
+    "artist": "Vitão",
+    "durationSec": 235,
+    "spotifyUrl": "https://open.spotify.com/track/1BoDeH9mShHMX9NWzKSz4a"
+  },
+  {
+    "id": "1Qdwu5BdB55HZIzTwomVrp",
+    "title": "From This Moment On / You're Still the One",
+    "artist": "Caleb and Kelsey",
+    "durationSec": 222,
+    "spotifyUrl": "https://open.spotify.com/track/1Qdwu5BdB55HZIzTwomVrp"
+  },
+  {
+    "id": "0AS63m1wHv9n4VVRizK6Hc",
+    "title": "Mercy",
+    "artist": "Shawn Mendes",
+    "durationSec": 209,
+    "spotifyUrl": "https://open.spotify.com/track/0AS63m1wHv9n4VVRizK6Hc"
+  },
+  {
+    "id": "3FAJ6O0NOHQV8Mc5Ri6ENp",
+    "title": "Heartbreak Anniversary",
+    "artist": "GIVĒON",
+    "durationSec": 198,
+    "spotifyUrl": "https://open.spotify.com/track/3FAJ6O0NOHQV8Mc5Ri6ENp"
+  },
+  {
+    "id": "52472bE4pJt9deXvlAZ4W8",
+    "title": "Baixou",
+    "artist": "Mastiksoul, Eros & Wezsdy, Mary J.",
+    "durationSec": 222,
+    "spotifyUrl": "https://open.spotify.com/track/52472bE4pJt9deXvlAZ4W8"
+  },
+  {
+    "id": "0rimetBQIYXE3uMCbuXBUa",
+    "title": "A Woman's Worth",
+    "artist": "Alicia Keys",
+    "durationSec": 303,
+    "spotifyUrl": "https://open.spotify.com/track/0rimetBQIYXE3uMCbuXBUa"
+  },
+  {
+    "id": "5rPzPAaOUceS8HiAculegz",
+    "title": "Bad Girl",
+    "artist": "USHER",
+    "durationSec": 262,
+    "spotifyUrl": "https://open.spotify.com/track/5rPzPAaOUceS8HiAculegz"
+  },
+  {
+    "id": "1bl99Q4umnPomYGv3dQP67",
+    "title": "Wonderful",
+    "artist": "Ja Rule, R. Kelly, Ashanti",
+    "durationSec": 271,
+    "spotifyUrl": "https://open.spotify.com/track/1bl99Q4umnPomYGv3dQP67"
+  },
+  {
+    "id": "3EJtmHfQEU7uMuh88sym30",
+    "title": "Teach Me",
+    "artist": "Lee Vasi",
+    "durationSec": 141,
+    "spotifyUrl": "https://open.spotify.com/track/3EJtmHfQEU7uMuh88sym30"
+  },
+  {
+    "id": "7N1qiiMNnL9t4HxBtet1zr",
+    "title": "Tratar Bem",
+    "artist": "Anselmo Ralph",
+    "durationSec": 190,
+    "spotifyUrl": "https://open.spotify.com/track/7N1qiiMNnL9t4HxBtet1zr"
+  },
+  {
+    "id": "7vrJn5hDSXRmdXoR30KgF1",
+    "title": "BICHOTA",
+    "artist": "KAROL G",
+    "durationSec": 179,
+    "spotifyUrl": "https://open.spotify.com/track/7vrJn5hDSXRmdXoR30KgF1"
+  },
+  {
+    "id": "43FqDD2uIKHjJMvU3sx29R",
+    "title": "It's So Hot (feat. MC Me)",
+    "artist": "Denis Graça",
+    "durationSec": 208,
+    "spotifyUrl": "https://open.spotify.com/track/43FqDD2uIKHjJMvU3sx29R"
+  },
+  {
+    "id": "3ejUZVFVoxF7KhzTivN2Tl",
+    "title": "Como Te Llamas",
+    "artist": "Claydee",
+    "durationSec": 176,
+    "spotifyUrl": "https://open.spotify.com/track/3ejUZVFVoxF7KhzTivN2Tl"
+  },
+  {
+    "id": "5ICJXqWJ2v3nvG89pRarN2",
+    "title": "Crazy in Love",
+    "artist": "Scubba, Ivette Moraes",
+    "durationSec": 202,
+    "spotifyUrl": "https://open.spotify.com/track/5ICJXqWJ2v3nvG89pRarN2"
+  },
+  {
+    "id": "1DgHVOq15mmso5RY0YQy6l",
+    "title": "Bumbum de Ouro",
+    "artist": "Gloria Groove",
+    "durationSec": 167,
+    "spotifyUrl": "https://open.spotify.com/track/1DgHVOq15mmso5RY0YQy6l"
+  },
+  {
+    "id": "3MH4Qwn0qcUvzzqKSLdcnd",
+    "title": "Make It Hot",
+    "artist": "Major Lazer, Anitta, Diplo",
+    "durationSec": 168,
+    "spotifyUrl": "https://open.spotify.com/track/3MH4Qwn0qcUvzzqKSLdcnd"
+  },
+  {
+    "id": "4FEY26Vko8E5gEup78Gznf",
+    "title": "She Lovin It",
+    "artist": "Trey Songz",
+    "durationSec": 189,
+    "spotifyUrl": "https://open.spotify.com/track/4FEY26Vko8E5gEup78Gznf"
+  },
+  {
+    "id": "4rq1DYYshicEI0p1O9HyaO",
+    "title": "Evapora",
+    "artist": "IZA, Ciara, Major Lazer",
+    "durationSec": 127,
+    "spotifyUrl": "https://open.spotify.com/track/4rq1DYYshicEI0p1O9HyaO"
+  },
+  {
+    "id": "6ZSO7kPn8IMJFymyticbJO",
+    "title": "Gold",
+    "artist": "Kiiara",
+    "durationSec": 226,
+    "spotifyUrl": "https://open.spotify.com/track/6ZSO7kPn8IMJFymyticbJO"
+  },
+  {
+    "id": "5JB0ErYyuREMMEGLyUjXih",
+    "title": "Mi",
+    "artist": "Mariah Carey",
+    "durationSec": 169,
+    "spotifyUrl": "https://open.spotify.com/track/5JB0ErYyuREMMEGLyUjXih"
+  },
+  {
+    "id": "4rXwsc8gGDFC0FusS3A4WF",
+    "title": "I DO",
+    "artist": "Jordyn Simone, Joseph Solomon",
+    "durationSec": 235,
+    "spotifyUrl": "https://open.spotify.com/track/4rXwsc8gGDFC0FusS3A4WF"
+  },
+  {
+    "id": "4ArngjGoXqhTtpQO0pPFxp",
+    "title": "We Belong Together",
+    "artist": "Sheer Element",
+    "durationSec": 215,
+    "spotifyUrl": "https://open.spotify.com/track/4ArngjGoXqhTtpQO0pPFxp"
+  },
+  {
+    "id": "06iBEeAvZXnByI9GWMb823",
+    "title": "Boom",
+    "artist": "Ofi La Melodia",
+    "durationSec": 211,
+    "spotifyUrl": "https://open.spotify.com/track/06iBEeAvZXnByI9GWMb823"
+  },
+  {
+    "id": "4uHELE4MjDsohy2PxcGqzL",
+    "title": "Human Nature",
+    "artist": "BWB, Rick Braun, Kirk Whalum, Norman Brown",
+    "durationSec": 323,
+    "spotifyUrl": "https://open.spotify.com/track/4uHELE4MjDsohy2PxcGqzL"
+  },
+  {
+    "id": "0SYfxoL8HXUqGxrtM2Q1Fq",
+    "title": "Medo Bobo",
+    "artist": "Rubel",
+    "durationSec": 198,
+    "spotifyUrl": "https://open.spotify.com/track/0SYfxoL8HXUqGxrtM2Q1Fq"
+  },
+  {
+    "id": "17mu3Verhn41kkvGvffTlA",
+    "title": "Jump Round (Dopeman Remixx)",
+    "artist": "Slayer FIJI",
+    "durationSec": 125,
+    "spotifyUrl": "https://open.spotify.com/track/17mu3Verhn41kkvGvffTlA"
+  },
+  {
+    "id": "4qaL23h3Kyuyu0dcTfcrhO",
+    "title": "You Broke Me First",
+    "artist": "Conor Maynard",
+    "durationSec": 161,
+    "spotifyUrl": "https://open.spotify.com/track/4qaL23h3Kyuyu0dcTfcrhO"
+  },
+  {
+    "id": "6DDkZL1jdDamAvtwRkC3dY",
+    "title": "Me Kuia Bué (feat. Badoxa)",
+    "artist": "G-Amado, Badoxa",
+    "durationSec": 251,
+    "spotifyUrl": "https://open.spotify.com/track/6DDkZL1jdDamAvtwRkC3dY"
+  },
+  {
+    "id": "7qWszdYQHJUXLmlmDgWyqp",
+    "title": "Ms. Killa",
+    "artist": "Mykel Forever, Elji Beatzkilla",
+    "durationSec": 209,
+    "spotifyUrl": "https://open.spotify.com/track/7qWszdYQHJUXLmlmDgWyqp"
+  },
+  {
+    "id": "0d4X1l5kvJ8ZytRK7T5xwn",
+    "title": "Any Given Time",
+    "artist": "Outlandish",
+    "durationSec": 277,
+    "spotifyUrl": "https://open.spotify.com/track/0d4X1l5kvJ8ZytRK7T5xwn"
+  },
+  {
+    "id": "2iMDpyy7Xc1J0I0PZSXnvn",
+    "title": "Modo avião",
+    "artist": "LUDMILLA",
+    "durationSec": 188,
+    "spotifyUrl": "https://open.spotify.com/track/2iMDpyy7Xc1J0I0PZSXnvn"
+  },
+  {
+    "id": "64p6ua7zpf66s62StC2QLv",
+    "title": "Bad Boy (feat. Luana Kiara)",
+    "artist": "Raaban, Tungevaag, Luana Kiara",
+    "durationSec": 191,
+    "spotifyUrl": "https://open.spotify.com/track/64p6ua7zpf66s62StC2QLv"
+  },
+  {
+    "id": "37pwuRTOrveRxongpOWlgn",
+    "title": "Take A Toke",
+    "artist": "C & C Music Factory",
+    "durationSec": 326,
+    "spotifyUrl": "https://open.spotify.com/track/37pwuRTOrveRxongpOWlgn"
+  },
+  {
+    "id": "72zkToHDUwbm9fmnpmR1Bg",
+    "title": "I Wanna Dance",
+    "artist": "2Much",
+    "durationSec": 252,
+    "spotifyUrl": "https://open.spotify.com/track/72zkToHDUwbm9fmnpmR1Bg"
+  },
+  {
+    "id": "1oNToERLIN71YCPLbRIQGQ",
+    "title": "Let Me Hold You (feat. Omarion)",
+    "artist": "Bow Wow, Omarion",
+    "durationSec": 248,
+    "spotifyUrl": "https://open.spotify.com/track/1oNToERLIN71YCPLbRIQGQ"
+  },
+  {
+    "id": "6BLLoHOQqY3rOpMoaO6yHv",
+    "title": "Danca Kizomba",
+    "artist": "Stony",
+    "durationSec": 229,
+    "spotifyUrl": "https://open.spotify.com/track/6BLLoHOQqY3rOpMoaO6yHv"
+  },
+  {
+    "id": "4arL1sT8kZRhijRwo1l4xT",
+    "title": "Se të dua",
+    "artist": "Arilena Ara, Alis",
+    "durationSec": 194,
+    "spotifyUrl": "https://open.spotify.com/track/4arL1sT8kZRhijRwo1l4xT"
+  },
+  {
+    "id": "7s9UOxnURiMflZwCsgLhIl",
+    "title": "Deixa-Me Ir",
+    "artist": "7AL3M",
+    "durationSec": 236,
+    "spotifyUrl": "https://open.spotify.com/track/7s9UOxnURiMflZwCsgLhIl"
+  },
+  {
+    "id": "4zRIOvIYuxzFrDRlEWLv4V",
+    "title": "Te Amo - Acústico",
+    "artist": "Calema",
+    "durationSec": 374,
+    "spotifyUrl": "https://open.spotify.com/track/4zRIOvIYuxzFrDRlEWLv4V"
+  },
+  {
+    "id": "6gP0cvDaIOwiCdaOd1bmcW",
+    "title": "Tattoo - Spanish Version",
+    "artist": "Kevz",
+    "durationSec": 153,
+    "spotifyUrl": "https://open.spotify.com/track/6gP0cvDaIOwiCdaOd1bmcW"
+  },
+  {
+    "id": "3gAXQ7LNt8E9xDT4TgD6dQ",
+    "title": "Vai a Origem",
+    "artist": "Calema",
+    "durationSec": 291,
+    "spotifyUrl": "https://open.spotify.com/track/3gAXQ7LNt8E9xDT4TgD6dQ"
+  },
+  {
+    "id": "7egReJkyBWN84ZLDA9XTJM",
+    "title": "Talking to the Moon",
+    "artist": "Ashley Marina",
+    "durationSec": 231,
+    "spotifyUrl": "https://open.spotify.com/track/7egReJkyBWN84ZLDA9XTJM"
+  },
+  {
+    "id": "1u0ZaydMxX6gCdxjAt95iG",
+    "title": "Number One (feat. Lil Saint)",
+    "artist": "Celma Ribas, Lil Saint",
+    "durationSec": 224,
+    "spotifyUrl": "https://open.spotify.com/track/1u0ZaydMxX6gCdxjAt95iG"
+  },
+  {
+    "id": "2wZTnl0pPFr3HBcyXfOaVJ",
+    "title": "Until The End Of Time (with Beyoncé)",
+    "artist": "Justin Timberlake, Beyoncé",
+    "durationSec": 322,
+    "spotifyUrl": "https://open.spotify.com/track/2wZTnl0pPFr3HBcyXfOaVJ"
+  },
+  {
+    "id": "4FyKC8jzFgZ1CoJ9xMto2O",
+    "title": "Crying Out For Me - Radio Edit",
+    "artist": "Mario",
+    "durationSec": 262,
+    "spotifyUrl": "https://open.spotify.com/track/4FyKC8jzFgZ1CoJ9xMto2O"
+  },
+  {
+    "id": "34LuH4e2DZhNOpWgmioeWB",
+    "title": "Sexy Lady",
+    "artist": "Denis Graça",
+    "durationSec": 274,
+    "spotifyUrl": "https://open.spotify.com/track/34LuH4e2DZhNOpWgmioeWB"
+  },
+  {
+    "id": "6D7wMJTXUj9TfMyj9PHCjw",
+    "title": "Divagar",
+    "artist": "Elizio",
+    "durationSec": 195,
+    "spotifyUrl": "https://open.spotify.com/track/6D7wMJTXUj9TfMyj9PHCjw"
+  },
+  {
+    "id": "4Y6rQkGsoIwmgpMyJ0aLTg",
+    "title": "Conta Ma Mi",
+    "artist": "Denis Graça",
+    "durationSec": 275,
+    "spotifyUrl": "https://open.spotify.com/track/4Y6rQkGsoIwmgpMyJ0aLTg"
+  },
+  {
+    "id": "5tMIrapXY40t9GHD2BbBaJ",
+    "title": "Human Nature - Acoustic",
+    "artist": "Matt Johnson, Alex Francis",
+    "durationSec": 228,
+    "spotifyUrl": "https://open.spotify.com/track/5tMIrapXY40t9GHD2BbBaJ"
+  },
+  {
+    "id": "4tSZPlEAJNEhl9WyxZj6q5",
+    "title": "Angela",
+    "artist": "Emma Peters",
+    "durationSec": 170,
+    "spotifyUrl": "https://open.spotify.com/track/4tSZPlEAJNEhl9WyxZj6q5"
+  },
+  {
+    "id": "0lMafSfME2iJEE972bsQaK",
+    "title": "Ba Ba Bad Remix",
+    "artist": "Kybba, Sean Paul, Ryan Castro, Busy Signal",
+    "durationSec": 147,
+    "spotifyUrl": "https://open.spotify.com/track/0lMafSfME2iJEE972bsQaK"
+  },
+  {
+    "id": "1vakYXFvKmc93xk6bldMQD",
+    "title": "Is It A Crime?",
+    "artist": "No Guidnce",
+    "durationSec": 142,
+    "spotifyUrl": "https://open.spotify.com/track/1vakYXFvKmc93xk6bldMQD"
+  },
+  {
+    "id": "0swTG7z8C5iMmQBpm7L3ht",
+    "title": "Superhuman (feat. Keri Hilson)",
+    "artist": "Chris Brown, Keri Hilson",
+    "durationSec": 220,
+    "spotifyUrl": "https://open.spotify.com/track/0swTG7z8C5iMmQBpm7L3ht"
+  },
+  {
+    "id": "6DvT1h2n5kWN0lXV63qVLq",
+    "title": "Next to You",
+    "artist": "Jordin Sparks",
+    "durationSec": 197,
+    "spotifyUrl": "https://open.spotify.com/track/6DvT1h2n5kWN0lXV63qVLq"
+  },
+  {
+    "id": "2169IKAivSUUFGcedGASXc",
+    "title": "16 Shots",
+    "artist": "Stefflon Don",
+    "durationSec": 225,
+    "spotifyUrl": "https://open.spotify.com/track/2169IKAivSUUFGcedGASXc"
+  },
+  {
+    "id": "5W8OFf4lhZO0feWHR0Q7UG",
+    "title": "Go Go Club",
+    "artist": "Bokoesam, $hirak, Chivv",
+    "durationSec": 147,
+    "spotifyUrl": "https://open.spotify.com/track/5W8OFf4lhZO0feWHR0Q7UG"
+  },
+  {
+    "id": "75mCJVVGQ9i6uIVPy6IvaV",
+    "title": "Go Down Deh (feat. Sean Paul & Shaggy)",
+    "artist": "Spice, Sean Paul, Shaggy",
+    "durationSec": 154,
+    "spotifyUrl": "https://open.spotify.com/track/75mCJVVGQ9i6uIVPy6IvaV"
+  },
+  {
+    "id": "6HdffpL3hV8rY8Z4OkQbMH",
+    "title": "Kiss Me - Acoustic",
+    "artist": "Amber Leigh Irish",
+    "durationSec": 135,
+    "spotifyUrl": "https://open.spotify.com/track/6HdffpL3hV8rY8Z4OkQbMH"
+  },
+  {
+    "id": "39vsqGcS9eHZYwfuvjLcKY",
+    "title": "Say My Name - Acoustic",
+    "artist": "Amber Leigh Irish",
+    "durationSec": 126,
+    "spotifyUrl": "https://open.spotify.com/track/39vsqGcS9eHZYwfuvjLcKY"
+  },
+  {
+    "id": "1t4mTdMjO8VUyrJJ6B7Lha",
+    "title": "Torn - Australian Idol Live Performance",
+    "artist": "kalani artis",
+    "durationSec": 113,
+    "spotifyUrl": "https://open.spotify.com/track/1t4mTdMjO8VUyrJJ6B7Lha"
+  },
+  {
+    "id": "4AYITlwiumljGdv0NIGR4T",
+    "title": "Mirrors - Acoustic",
+    "artist": "Jonah Baker",
+    "durationSec": 224,
+    "spotifyUrl": "https://open.spotify.com/track/4AYITlwiumljGdv0NIGR4T"
+  },
+  {
+    "id": "63k4sC3AiWOq9DhNvcrReP",
+    "title": "We Belong Together",
+    "artist": "Ni/Co, Ni/Co's Covers",
+    "durationSec": 210,
+    "spotifyUrl": "https://open.spotify.com/track/63k4sC3AiWOq9DhNvcrReP"
+  },
+  {
+    "id": "1BN6y3MnML0hvcqcGZHSkz",
+    "title": "Everytime We Touch - Yanou's Candlelight Mix",
+    "artist": "Cascada, Yanou",
+    "durationSec": 196,
+    "spotifyUrl": "https://open.spotify.com/track/1BN6y3MnML0hvcqcGZHSkz"
+  },
+  {
+    "id": "07dGKCAWUWe7hKnGcpuQ9B",
+    "title": "rain down on me - acoustic",
+    "artist": "Alexander Nate",
+    "durationSec": 157,
+    "spotifyUrl": "https://open.spotify.com/track/07dGKCAWUWe7hKnGcpuQ9B"
+  },
+  {
+    "id": "4HCpIhzKelkCloifq32KUl",
+    "title": "So Sick - Acoustic",
+    "artist": "Ne-Yo",
+    "durationSec": 183,
+    "spotifyUrl": "https://open.spotify.com/track/4HCpIhzKelkCloifq32KUl"
+  },
+  {
+    "id": "0eR4BYWps24j9JZe0RWQUi",
+    "title": "Quem Mandou Chamar",
+    "artist": "Tropkillaz, IZA, Matuê",
+    "durationSec": 179,
+    "spotifyUrl": "https://open.spotify.com/track/0eR4BYWps24j9JZe0RWQUi"
+  },
+  {
+    "id": "1t7ROk2a3bsED5BagoRk6u",
+    "title": "Faz Sentir",
+    "artist": "Naldo Benny, K. Rose",
+    "durationSec": 225,
+    "spotifyUrl": "https://open.spotify.com/track/1t7ROk2a3bsED5BagoRk6u"
+  },
+  {
+    "id": "6r5aiDpbduizbkwJEKxWUW",
+    "title": "Hola Coco",
+    "artist": "HAMEX",
+    "durationSec": 127,
+    "spotifyUrl": "https://open.spotify.com/track/6r5aiDpbduizbkwJEKxWUW"
+  },
+  {
+    "id": "1rPiAgK5DD2ve9aPujSJB7",
+    "title": "Biblical",
+    "artist": "Calum Scott",
+    "durationSec": 230,
+    "spotifyUrl": "https://open.spotify.com/track/1rPiAgK5DD2ve9aPujSJB7"
+  },
+  {
+    "id": "1X0CUBbUkYpqxJjZvuBzsr",
+    "title": "Genie in a Bottle",
+    "artist": "Sofia Karlberg",
+    "durationSec": 175,
+    "spotifyUrl": "https://open.spotify.com/track/1X0CUBbUkYpqxJjZvuBzsr"
+  },
+  {
+    "id": "1PZrHbJjt5t7dP9OGRxcD0",
+    "title": "Dale Don Dale",
+    "artist": "Don Omar",
+    "durationSec": 212,
+    "spotifyUrl": "https://open.spotify.com/track/1PZrHbJjt5t7dP9OGRxcD0"
+  },
+  {
+    "id": "3NLrRZoMF0Lx6zTlYqeIo4",
+    "title": "Here Without You",
+    "artist": "3 Doors Down",
+    "durationSec": 239,
+    "spotifyUrl": "https://open.spotify.com/track/3NLrRZoMF0Lx6zTlYqeIo4"
+  },
+  {
+    "id": "0Wb9s9oeJCNikrMNmli8lc",
+    "title": "Without You",
+    "artist": "Boyce Avenue",
+    "durationSec": 208,
+    "spotifyUrl": "https://open.spotify.com/track/0Wb9s9oeJCNikrMNmli8lc"
+  },
+  {
+    "id": "6utlh2gbcCNgVeaA6ZifLh",
+    "title": "Crazy in Love",
+    "artist": "Daniel De Bourg",
+    "durationSec": 165,
+    "spotifyUrl": "https://open.spotify.com/track/6utlh2gbcCNgVeaA6ZifLh"
+  },
+  {
+    "id": "4guQztGKAETkvuTekNeqBe",
+    "title": "You're Still The One",
+    "artist": "Teddy Swims",
+    "durationSec": 196,
+    "spotifyUrl": "https://open.spotify.com/track/4guQztGKAETkvuTekNeqBe"
+  },
+  {
+    "id": "2ZPOMV3L3rhoT54wZjB6GO",
+    "title": "YoYo",
+    "artist": "Gloria Groove, IZA",
+    "durationSec": 157,
+    "spotifyUrl": "https://open.spotify.com/track/2ZPOMV3L3rhoT54wZjB6GO"
+  },
+  {
+    "id": "6OxVtuGT4dvYZJiPi4o65I",
+    "title": "LOML (feat. Olamide)",
+    "artist": "Cheque, Olamide",
+    "durationSec": 196,
+    "spotifyUrl": "https://open.spotify.com/track/6OxVtuGT4dvYZJiPi4o65I"
+  },
+  {
+    "id": "7LtfpklIMpsU0tWw0EbIOl",
+    "title": "Tudo por Amor",
+    "artist": "Calema, Kataleya",
+    "durationSec": 206,
+    "spotifyUrl": "https://open.spotify.com/track/7LtfpklIMpsU0tWw0EbIOl"
+  },
+  {
+    "id": "6BRdmBiNfMAH1cMtwS4BIY",
+    "title": "Droppin da Bomb",
+    "artist": "Lariss",
+    "durationSec": 200,
+    "spotifyUrl": "https://open.spotify.com/track/6BRdmBiNfMAH1cMtwS4BIY"
+  },
+  {
+    "id": "0wUVwtui3Se9kGUfSD7gaU",
+    "title": "I Want to Know What Love Is - Acoustic",
+    "artist": "Hannah's Yard",
+    "durationSec": 171,
+    "spotifyUrl": "https://open.spotify.com/track/0wUVwtui3Se9kGUfSD7gaU"
+  },
+  {
+    "id": "0nJW01T7XtvILxQgC5J7Wh",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "durationSec": 214,
+    "spotifyUrl": "https://open.spotify.com/track/0nJW01T7XtvILxQgC5J7Wh"
+  },
+  {
+    "id": "3zmkCbsIVTXH5LvQ5twitZ",
+    "title": "MIL GRAU",
+    "artist": "Gloria Groove",
+    "durationSec": 146,
+    "spotifyUrl": "https://open.spotify.com/track/3zmkCbsIVTXH5LvQ5twitZ"
+  },
+  {
+    "id": "2is19a6HY7ZdWP654IMhEE",
+    "title": "Break My Heart Again",
+    "artist": "FINNEAS",
+    "durationSec": 238,
+    "spotifyUrl": "https://open.spotify.com/track/2is19a6HY7ZdWP654IMhEE"
+  },
+  {
+    "id": "3IqI8boTYbqJKEybByt4T3",
+    "title": "Dame Mais",
+    "artist": "Tropkillaz, Rincon Sapiência, Clau",
+    "durationSec": 195,
+    "spotifyUrl": "https://open.spotify.com/track/3IqI8boTYbqJKEybByt4T3"
+  },
+  {
+    "id": "7zf0av5cwpTtNiFkmTQTFC",
+    "title": "Un-thinkable",
+    "artist": "Jamie Isaac",
+    "durationSec": 240,
+    "spotifyUrl": "https://open.spotify.com/track/7zf0av5cwpTtNiFkmTQTFC"
+  },
+  {
+    "id": "3KetP1yc3bnadEq6mUxfiK",
+    "title": "Joga Mais",
+    "artist": "Blvck Skyle, MC Maquinha",
+    "durationSec": 106,
+    "spotifyUrl": "https://open.spotify.com/track/3KetP1yc3bnadEq6mUxfiK"
+  },
+  {
+    "id": "1x075F39Q0zOhjPzPKgG8E",
+    "title": "Baby By Me",
+    "artist": "50 Cent, Ne-Yo",
+    "durationSec": 213,
+    "spotifyUrl": "https://open.spotify.com/track/1x075F39Q0zOhjPzPKgG8E"
   }
 ]
